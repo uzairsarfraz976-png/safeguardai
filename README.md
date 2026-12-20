@@ -1,22 +1,26 @@
 # SafeGuard AI
 
-Industrial safety workspace • Step 3
+Industrial safety dashboard • Step 4
 
 The public demo uses fictional records. The signed-in workspace uses the existing Supabase project for facilities, reports, corrective actions and activity history. The HTML includes the frontend code, fonts and styles. No build or package installation is required.
 
+## Industrial safety dashboard
+
+Open `?view=demo` for fictional examples or `?view=workspace` for your company dashboard. Filter by facility, report date and severity. Action totals refer to the filtered reports. The workspace uses the latest 100 records per category and refreshes after record changes. The monitoring panel shows which sources are available. CCTV and detector feeds are currently unconnected.
+
 ## Publish on GitHub Pages
 
-1. Create a public repository named `SafeGuard-AI` at [GitHub](https://github.com/new). Leave the automatic README option unchecked.
+1. Create a public repository named `safeguardai` at [GitHub](https://github.com/new). Leave the automatic README option unchecked.
 2. Upload `index.html` and `README.md` directly to the root of the main branch and commit. Remove any download suffix such as (1) from the filenames.
 3. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, **main**, and **/ (root)**. Save.
-4. After the Pages deployment succeeds, open **Visit site**. With the suggested name, the expected URL is `https://uzairsarfraz976-png.github.io/SafeGuard-AI/`. Use the actual published address if it differs.
+4. After the Pages deployment succeeds, open **Visit site**. With the suggested name, the expected URL is `https://uzairsarfraz976-png.github.io/safeguardai/`. Use the actual published address if it differs.
 
 ## Connect sign-in redirects
 
 In the existing Supabase project, open **Authentication → URL Configuration**. If GitHub Pages is your primary site, set Site URL to the published address including the trailing slash. Add these entries to Redirect URLs, substituting your actual Pages address if different. Keep other active URLs.
 
-- `https://uzairsarfraz976-png.github.io/SafeGuard-AI/?view=workspace`
-- `https://uzairsarfraz976-png.github.io/SafeGuard-AI/?view=reset`
+- `https://uzairsarfraz976-png.github.io/safeguardai/?view=workspace`
+- `https://uzairsarfraz976-png.github.io/safeguardai/?view=reset`
 
 Save the changes. Google sign-in also requires the Google provider to be enabled in Supabase. Its Google Cloud callback is `https://zpzniogjtvfsnoosptse.supabase.co/auth/v1/callback`. Keep private keys and client secrets out of GitHub. This build contains the public Supabase URL and publishable key. The Step 3 tables are already installed.
 
