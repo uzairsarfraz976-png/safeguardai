@@ -1,8 +1,12 @@
 # SafeGuard AI
 
-Industrial safety dashboard • Step 4
+Employee and department management • Step 5
 
 The public demo uses fictional records. The signed-in workspace uses the existing Supabase project for facilities, reports, corrective actions and activity history. The HTML includes the frontend code, fonts and styles. No build or package installation is required.
+
+## Employee and department directory
+
+The signed-in workspace lets members search their company directory by name, job title, department and active status. Owners, admins and safety managers can add or rename departments and create, edit, transfer, archive or restore employee records. Directory entries do not create authentication accounts. The public demo keeps edits in memory. The database migration is tracked under `supabase/migrations` and has been applied to the existing project.
 
 ## Industrial safety dashboard
 
